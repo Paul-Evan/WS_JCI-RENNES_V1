@@ -1,0 +1,143 @@
+{
+  "method": "Lighthouse mobile simulated, three runs per URL; explicit median assertions",
+  "lighthouseVersion": "13.9.0",
+  "cpuSlowdownMultiplier": 4,
+  "INP": "not measured",
+  "pages": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "runs": [
+        {
+          "timestamp": "2026-12-20T16:47:37.773Z",
+          "performance": 0.99,
+          "accessibility": 1,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 2271.0407000000005,
+          "tbtMs": 13,
+          "cls": 0
+        },
+        {
+          "timestamp": "2026-12-20T16:47:47.190Z",
+          "performance": 0.99,
+          "accessibility": 1,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 2259.1063750000003,
+          "tbtMs": 8.5,
+          "cls": 0
+        },
+        {
+          "timestamp": "2026-12-20T16:47:56.179Z",
+          "performance": 0.99,
+          "accessibility": 1,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 2259.1068999999998,
+          "tbtMs": 9.5,
+          "cls": 0
+        }
+      ],
+      "median": {
+        "performance": 0.99,
+        "accessibility": 1,
+        "bestPractices": 1,
+        "seo": 0.66,
+        "lcpMs": 2259.1068999999998,
+        "tbtMs": 9.5,
+        "cls": 0
+      },
+      "lcpRangeMs": [2259.1063750000003, 2271.0407000000005]
+    },
+    {
+      "url": "http://127.0.0.1:4173/contact",
+      "runs": [
+        {
+          "timestamp": "2026-12-20T16:48:04.731Z",
+          "performance": 1,
+          "accessibility": 1,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 755.8317,
+          "tbtMs": 7.5,
+          "cls": 0
+        },
+        {
+          "timestamp": "2026-12-20T16:48:13.461Z",
+          "performance": 1,
+          "accessibility": 1,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 753.9437,
+          "tbtMs": 8,
+          "cls": 0
+        },
+        {
+          "timestamp": "2026-12-20T16:48:21.709Z",
+          "performance": 1,
+          "accessibility": 1,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 754.5798,
+          "tbtMs": 7.5,
+          "cls": 0
+        }
+      ],
+      "median": {
+        "performance": 1,
+        "accessibility": 1,
+        "bestPractices": 1,
+        "seo": 0.66,
+        "lcpMs": 754.5798,
+        "tbtMs": 7.5,
+        "cls": 0
+      },
+      "lcpRangeMs": [753.9437, 755.8317]
+    },
+    {
+      "url": "http://127.0.0.1:4173/rennes-2028",
+      "runs": [
+        {
+          "timestamp": "2026-12-20T16:48:29.919Z",
+          "performance": 1,
+          "accessibility": 0.96,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 756.2227,
+          "tbtMs": 8,
+          "cls": 0
+        },
+        {
+          "timestamp": "2026-12-20T16:48:38.710Z",
+          "performance": 1,
+          "accessibility": 0.96,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 755.6137000000001,
+          "tbtMs": 8,
+          "cls": 0
+        },
+        {
+          "timestamp": "2026-12-20T16:48:47.071Z",
+          "performance": 1,
+          "accessibility": 0.96,
+          "bestPractices": 1,
+          "seo": 0.66,
+          "lcpMs": 755.6827000000001,
+          "tbtMs": 8,
+          "cls": 0
+        }
+      ],
+      "median": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "bestPractices": 1,
+        "seo": 0.66,
+        "lcpMs": 755.6827000000001,
+        "tbtMs": 8,
+        "cls": 0
+      },
+      "lcpRangeMs": [755.6137000000001, 756.2227]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+backend/dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+tmp/
+resources/
+ressources/
+test-results/
+playwright-report/
+.lighthouseci/

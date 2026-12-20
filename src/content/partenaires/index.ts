@@ -1,0 +1,3 @@
+import type { Partner } from '../../types/content';
+// Uniquement des contenus validés ; conserver les brouillons avec status: 'draft'.
+export const partners: Partner[] = [];

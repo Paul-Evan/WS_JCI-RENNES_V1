@@ -1,0 +1,3 @@
+# Avant publication
+
+Valider : élection et composition du bureau 2027 ; portraits et autorisations ; bios et contacts professionnels ; historique local ; actions et impacts sourcés ; articles et dates ; événements confirmés et campagnes HelloAsso ; équipe COC et charte définitive ; dates, lieux, tarifs et programme 2028 ; partenaires et autorisations de logos ; réseaux sociaux ; coordonnées associatives ; responsable de publication, RNA/SIREN et hébergeur ; base légale et conservation des demandes ; droits des photos de maquette. La liste candidate et les documents internes ne constituent pas une validation éditoriale.

@@ -1,0 +1,10 @@
+import { lazy } from 'react';
+export const Board = lazy(() => import('../pages/Board'));
+export const Actions = lazy(() => import('../pages/Actions'));
+export const News = lazy(() => import('../pages/News'));
+export const Events = lazy(() => import('../pages/Events'));
+export const Congress = lazy(() => import('../pages/Congress'));
+export const Contact = lazy(() => import('../pages/Contact'));
+export const Join = lazy(() => import('../pages/Join'));
+export const Legal = lazy(() => import('../pages/Legal'));
+export const NotFound = lazy(() => import('../pages/NotFound'));

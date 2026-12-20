@@ -1,0 +1,4 @@
+# Charte — décision préalable au design system
+
+Sources consultées : quatre SVG officiels JCEL 2026, fichiers et licences des polices, textes et médias des deux maquettes PPTX. Aucun brandbook fourni.
+Les SVG contiennent #18152D, #0C96D4, #1197D5, #58BEBE ; leurs couleurs intrinsèques sont préservées. Palette d'interface demandée : #15152D, #009BCB, #53B5B8, #F4F8FA, #FFFFFF. Bleu sombre #006C91 pour le texte et les boutons à petit texte blanc afin de garantir le contraste ; bleu JCI conservé sur les grandes surfaces et CTA avec texte bleu nuit. Plus Jakarta Sans auto-hébergée, licence OFL jointe. Logos proportionnels sans redessin. Thème congrès paramétrable et provisoire. Photos extraites de la maquette : usage local uniquement, droits à confirmer. Aucun nom de membre candidat ou partenaire supposé.

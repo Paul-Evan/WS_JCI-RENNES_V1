@@ -1,0 +1,59 @@
+[
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image3.jpg",
+    "production": "public/images/association/collectif-breton-640.webp",
+    "dimensions": [640, 427],
+    "bytes": 39662,
+    "rights": "local-preview-only; confirmation required"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image3.jpg",
+    "production": "public/images/association/collectif-breton-1280.webp",
+    "dimensions": [1280, 853],
+    "bytes": 136208,
+    "rights": "local-preview-only; confirmation required"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image3.jpg",
+    "production": "public/images/association/collectif-breton-1920.webp",
+    "dimensions": [1920, 1280],
+    "bytes": 304560,
+    "rights": "local-preview-only; confirmation required"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image1.jpeg",
+    "production": "public/images/association/rencontre-collective-700.webp",
+    "dimensions": [700, 175],
+    "bytes": 35786,
+    "rights": "local-preview-only; confirmation required"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image1.jpeg",
+    "production": "public/images/association/rencontre-collective-1400.webp",
+    "dimensions": [1400, 349],
+    "bytes": 99578,
+    "rights": "local-preview-only; confirmation required"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image6.jpg",
+    "production": "public/images/rennes-2028/embleme-provisoire-600.webp",
+    "dimensions": [600, 598],
+    "bytes": 74268,
+    "rights": "local-preview-only; confirmation required"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image3.jpg",
+    "production": "public/images/association/collectif-breton-mobile.webp",
+    "dimensions": [768, 1280],
+    "bytes": 126492,
+    "rights": "local-preview-only; confirmation required",
+    "crop": "matches existing mobile CSS object-position 62%; full source retained"
+  },
+  {
+    "original": "resources/02-design/references/visuel-page-jce-coc28/media/image6.jpg",
+    "production": "public/images/rennes-2028/embleme-provisoire-320.webp",
+    "dimensions": [320, 319],
+    "bytes": 30638,
+    "rights": "local-preview-only; confirmation required"
+  }
+]

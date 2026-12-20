@@ -1,0 +1,35 @@
+{
+  "method": "first local mobile simulated run, before HTTP compression and responsive media pass",
+  "runs": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "performance": 0.72,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 0.66,
+      "lcpMs": 2859.3804999999998,
+      "tbtMs": 950.8097499999997,
+      "cls": 0
+    },
+    {
+      "url": "http://127.0.0.1:4173/rennes-2028",
+      "performance": 1,
+      "accessibility": 0.96,
+      "bestPractices": 1,
+      "seo": 0.66,
+      "lcpMs": 904.5677000000001,
+      "tbtMs": 9,
+      "cls": 0
+    },
+    {
+      "url": "http://127.0.0.1:4173/contact",
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 0.66,
+      "lcpMs": 917.4231,
+      "tbtMs": 19.5,
+      "cls": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+backend/dist
+resources
+ressources
+tmp
+test-results
+package-lock.json
+docs/RESOURCE_MANIFEST.json
